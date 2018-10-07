@@ -1,1 +1,16 @@
-Test
+= AsciiDoc Article Title
+
+:toc:
+
+== First level heading
+
+.Table title
+|===
+|Column heading 1 |Column heading 2
+
+|Column 1, row 1
+|Column 2, row 1
+
+|Column 1, row 2
+|Column 2, row 2
+|===
